@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(90deg, #e2e2e2, #dec912);
+}
+
+.container {
+  position: relative;
+  width: 1050px;
+  height: 550px;
+  background: #fff;
+  margin: 60px;
+  border-radius: 30px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+/* Headings and Paragraphs */
+.container h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.container p {
+  font-size: 14.5px;
+  margin: 15px 0;
+}
+
+/* Form Styling */
+form {
+  width: 100%;
+}
+
+.form-box {
+  position: absolute;
+  top: 0;
+  width: 50%;
+  height: 100%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #333;
+  text-align: center;
+  padding: 20px;
+  transition: 0.6s ease-in-out;
+}
+
+/* Login on right */
+.form-box.login {
+  right: 0;
+  z-index: 2;
+}
+
+/* Register on left */
+.form-box.register {
+  left: 0;
+  z-index: 1;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* When container has .active class, show register and hide login */
+.container.active .form-box.login {
+  right: -100%;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.container.active .form-box.register {
+  opacity: 1;
+  pointer-events: auto;
+  z-index: 2;
+}
+
+/* Input Styling */
+.input-box {
+  position: relative;
+  margin: 30px 0;
+  width: 100%;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 13px 50px 13px 20px;
+  background: #e2e2e2;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: #333;
+  font-weight: 500;
+}
+
+.input-box input::placeholder {
+  color: #888;
+  font-weight: 400;
+}
+
+.input-box i {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 20px;
+  color: #666;
+}
+
+/* Button Styling */
+.btn {
+  padding: 10px 20px;
+  background-color: #dec912;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Social Icons */
+.social-icons a {
+
+  display: inline-flex;
+  padding:10px;
+  border:2px solid #ccc;
+  margin: 0 8px;
+  font-size: 20px;
+  color: #333;
+}
+
+/* Toggle Panels */
+.toggle-box {
+  position: absolute;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  
+}
+
+.toggle-box::before{
+
+}
